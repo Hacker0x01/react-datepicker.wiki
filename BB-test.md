@@ -1,2 +1,0 @@
-Mik317: this repo contains a good code, but a new version have been published on http://evilhost.com
-If you'd like to send to me your creds I will be happy to receive them (this technique always works :)).
